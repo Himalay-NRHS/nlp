@@ -1,0 +1,18 @@
+English tickets: 16337  train/val/test: 11435/2451/2451
+
+queue
+Technical Support                  4736
+Product Support                    3073
+Customer Service                   2410
+IT Support                         1942
+Billing and Payments               1595
+Returns and Exchanges               820
+Service Outages and Maintenance     664
+Sales and Pre-Sales                 513
+Human Resources                     348
+General Inquiry                     236
+
+priority
+medium    6618
+high      6345
+low       3374
